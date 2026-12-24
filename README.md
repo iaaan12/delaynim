@@ -1,3 +1,5 @@
+> Esta es mi versión de [NIMStats](https://github.com/MauroDruwel/NIMStats), creado por [Mauro Druwel](https://github.com/MauroDruwel). El proyecto original y su diseño son suyos.
+
 <div align="center">
 
 [![NIMStats Banner](https://capsule-render.vercel.app/api?type=waving&color=76b900&height=220&section=header&text=NIMStats&fontSize=90&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Real-Time%20NVIDIA%20NIM%20Benchmark%20Dashboard&descSize=22&descAlignY=60&descAlign=50)](https://nimstats.maurodruwel.be/)
